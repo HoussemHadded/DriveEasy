@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: client-service
+  config:
+    import: optional:configserver:http://localhost:8888
+server:
+  port: 8082
+management:
+  zipkin:
+    tracing:
+      export:
+        enabled: false  

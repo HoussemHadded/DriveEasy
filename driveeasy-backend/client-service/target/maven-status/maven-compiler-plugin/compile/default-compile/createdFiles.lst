@@ -1,0 +1,8 @@
+tn\driveeasy\client\controller\ClientController.class
+tn\driveeasy\client\repository\ClientRepository.class
+tn\driveeasy\client\ClientServiceApplication.class
+tn\driveeasy\client\service\ClientService$Eligibility.class
+tn\driveeasy\client\model\Client.class
+tn\driveeasy\client\service\ClientService.class
+tn\driveeasy\client\controller\ApiExceptionHandler.class
+tn\driveeasy\client\model\CategorieClient.class

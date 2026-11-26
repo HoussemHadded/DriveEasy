@@ -1,0 +1,9 @@
+tn\driveeasy\vehicule\VehiculeServiceApplication.class
+tn\driveeasy\vehicule\controller\ApiExceptionHandler.class
+tn\driveeasy\vehicule\model\Boite.class
+tn\driveeasy\vehicule\service\VehiculeService.class
+tn\driveeasy\vehicule\repository\VehiculeRepository.class
+tn\driveeasy\vehicule\controller\VehiculeController.class
+tn\driveeasy\vehicule\model\StatutVehicule.class
+tn\driveeasy\vehicule\model\Carburant.class
+tn\driveeasy\vehicule\model\Vehicule.class

@@ -1,0 +1,11 @@
+tn\driveeasy\location\LocationServiceApplication.class
+tn\driveeasy\location\controller\ApiExceptionHandler.class
+tn\driveeasy\location\model\StatutLocation.class
+tn\driveeasy\location\dto\RequestDtos$StartRental.class
+tn\driveeasy\location\dto\RequestDtos$CreateRental.class
+tn\driveeasy\location\dto\RequestDtos$ReturnRental.class
+tn\driveeasy\location\repository\LocationRepository.class
+tn\driveeasy\location\controller\LocationController.class
+tn\driveeasy\location\model\Location.class
+tn\driveeasy\location\service\LocationService.class
+tn\driveeasy\location\dto\RequestDtos.class
